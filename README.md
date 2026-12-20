@@ -4,7 +4,7 @@ A Nix flake that publishes [cross-encoder/ms-marco-MiniLM-L6-v2](https://hugging
 
 ## Outputs
 
-- `packages.<system>.model` — a directory containing `config.json`, `model.safetensors`, `tokenizer.json`, `tokenizer_config.json`, `special_tokens_map.json`, and `vocab.txt`: about 92 MB together, of which `model.safetensors` is just over 90 MB. `packages.<system>.default` is the same derivation.
+- `packages.<system>.model` — a directory containing `config.json`, `model.safetensors`, `tokenizer.json`, `tokenizer_config.json`, `special_tokens_map.json`, and `vocab.txt`. `packages.<system>.default` is the same derivation.
 - `packages.<system>.update-version` — maintenance output, not needed to consume the flake.
 
 `<system>` covers `x86_64-linux`, `aarch64-linux`, and `aarch64-darwin`. There are no overlays, devShells, or apps.
